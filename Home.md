@@ -42,4 +42,4 @@ See as well the [REST API Reference documentation](https://github.com/adharapaym
 * [REST-API-PHP-Examples](https://github.com/adharapayments/REST-API-PHP-Examples): Contains a PHP application that you can run from your console and sets up price streaming.
 
 ### Going further:
-While you are welcome to download and browse the code and documentation that we provide in Arthika's public repositories, you will need a trading demo account. Please [contact Adhara's ACT](http://www.act.adhara.io/contact/) if you would like to register and open a demo account.
+While you are welcome to download and browse the code and documentation that we provide in Adhara's public repositories, you will need a trading demo account. Please [contact Adhara's ACT](http://www.act.adhara.io/contact/) if you would like to register and open a demo account.
