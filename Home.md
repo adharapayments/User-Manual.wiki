@@ -38,8 +38,5 @@ See as well the [REST API Reference documentation](https://github.com/adharapaym
 #### Javascript
 * [REST-API-Javascript-Examples](https://github.com/adharapayments/REST-API-Javascript-Examples): Contains a Javascript application that sets up price streaming and displays price graph in your web browser.
 
-#### PHP
-* [REST-API-PHP-Examples](https://github.com/adharapayments/REST-API-PHP-Examples): Contains a PHP application that you can run from your console and sets up price streaming.
-
 ### Going further:
 While you are welcome to download and browse the code and documentation that we provide in Adhara's public repositories, you will need a trading demo account. Please [contact Adhara's ACT](http://act.adhara.io/contact/) if you would like to register and open a demo account.
